@@ -1,6 +1,8 @@
 <div align="center">
 
 # ﮩ٨ـﮩﮩ٨ـ♡ﮩ٨ـﮩﮩ٨ـ
+
+ [![Typing SVG](https://readme-typing-svg.demolab.com?font=Playfair+Display&letterSpacing=1px&pause=1000&color=0CFEF3&center=true&width=435&lines=Oh%2C+the+great+mysteries+of+life...)](https://git.io/typing-svg)
  
 ![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=keii-padzz&label=mepadlings)
 
